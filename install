@@ -25,18 +25,17 @@ proot-distro login ubuntu --user user2 --shared-tmp -- bash -c "cd; cd Zotero_li
 clear 
 echo "Masukan password sudo: 123456 (password tidak terlihat) lalu enter"
 
-proot-distro login ubuntu --user user2 --shared-tmp -- bash -c "cd; sudo apt install libreoffice -y"
 
 cd /data/data/com.termux/files/usr/var/lib/proot-distro/installed-rootfs/ubuntu/home/user2/Desktop
 
 wget https://raw.githubusercontent.com/panjiades/Zotero/refs/heads/main/Zotero.desktop
 
-wget https://raw.githubusercontent.com/panjiades/Zotero/refs/heads/main/Libre.desktop
+
 cd
 cd
 clear
 
 echo "Succes install, press any key.."
 read -n 1 -s          
-xdg-open "https://wps-pclevel.blogspot.com/2025/12/cara-menghubungkan-libre-dengan-zotero.html?m=1" 2>/dev/null || sensible-browser "https://wps-pclevel.blogspot.com/2025/12/cara-menghubungkan-libre-dengan-zotero.html?m=1"
+
 exit
